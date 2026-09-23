@@ -1,0 +1,15 @@
+com\northstar\attendance\Attendance$Status.class
+com\northstar\attendance\StudentClient.class
+com\northstar\attendance\StudentNotFoundException.class
+com\northstar\attendance\AttendanceExceptionHandler.class
+com\northstar\attendance\Attendance.class
+com\northstar\attendance\AttendanceRepository.class
+com\northstar\attendance\AttendanceNotFoundException.class
+com\northstar\attendance\AttendanceController.class
+com\northstar\attendance\ServiceSecurityConfig$JwtFilter.class
+com\northstar\attendance\AttendanceController$Request.class
+com\northstar\attendance\ServiceSecurityConfig.class
+com\northstar\attendance\AttendanceServiceApplication.class
+com\northstar\attendance\FeignConfig.class
+com\northstar\attendance\StudentClientFallback.class
+com\northstar\attendance\FeignConfig$JwtForwardingInterceptor.class

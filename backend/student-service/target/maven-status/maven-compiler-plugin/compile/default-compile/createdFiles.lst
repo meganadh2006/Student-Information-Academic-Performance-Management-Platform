@@ -1,0 +1,7 @@
+com\northstar\student\StudentController$StudentRequest.class
+com\northstar\student\StudentController.class
+com\northstar\student\ServiceSecurityConfig$JwtFilter.class
+com\northstar\student\StudentServiceApplication.class
+com\northstar\student\ServiceSecurityConfig.class
+com\northstar\student\Student.class
+com\northstar\student\StudentRepository.class

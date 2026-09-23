@@ -1,0 +1,5 @@
+com\northstar\gateway\JwtGatewayFilter.class
+com\northstar\gateway\ApiGatewayApplication.class
+com\northstar\gateway\RateLimitFilter.class
+com\northstar\gateway\RequestLoggingFilter.class
+com\northstar\gateway\RateLimitFilter$TokenBucket.class

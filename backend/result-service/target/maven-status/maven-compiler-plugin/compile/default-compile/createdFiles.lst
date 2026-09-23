@@ -1,0 +1,12 @@
+com\northstar\result\ResultController$Request.class
+com\northstar\result\StudentClientFallback.class
+com\northstar\result\ResultExceptionHandler.class
+com\northstar\result\ServiceSecurityConfig.class
+com\northstar\result\ResultRepository.class
+com\northstar\result\ResultController.class
+com\northstar\result\FeignConfig.class
+com\northstar\result\ResultServiceApplication.class
+com\northstar\result\Result.class
+com\northstar\result\FeignConfig$JwtForwardingInterceptor.class
+com\northstar\result\StudentClient.class
+com\northstar\result\ServiceSecurityConfig$JwtFilter.class

@@ -1,0 +1,9 @@
+com\northstar\auth\User$Role.class
+com\northstar\auth\UserRepository.class
+com\northstar\auth\JwtUtil.class
+com\northstar\auth\AuthServiceApplication.class
+com\northstar\auth\SecurityConfig.class
+com\northstar\auth\User.class
+com\northstar\auth\AuthController.class
+com\northstar\auth\AuthController$Credentials.class
+com\northstar\auth\JwtAuthenticationFilter.class
